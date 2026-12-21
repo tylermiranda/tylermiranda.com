@@ -1,0 +1,28 @@
+# Tyler Miranda
+
+> Senior Platform Engineer with 20+ years in IT (since 2005), specializing in enterprise virtual desktop infrastructure (Citrix DaaS, Azure Virtual Desktop, Windows 365 Cloud PC, Microsoft Intune, Entra ID, PowerShell), Model Context Protocol (MCP) tooling, Cloudflare Workers edge applications, and native SwiftUI iOS apps.
+
+## Profile & Links
+
+- [Portfolio & Engineering Notes](https://tylermiranda.com/)
+- [LinkedIn Profile](https://www.linkedin.com/in/tyler-miranda-pro/)
+- [GitHub](https://github.com/tylermiranda)
+- [Retro Desktop Simulator](https://tylermiranda.com/os/)
+
+## Projects
+
+- [SplitRowr](https://splitrowr.app/): Free iOS rowing companion app built in SwiftUI and Swift 6 that connects to Bluetooth rowing machines, tracks live splits, and syncs offline.
+- TaxDispute.app (in development): Web application built on Cloudflare Workers and D1 SQLite that helps homeowners turn county property records into a hearing packet.
+- Self-Hosted MCP Memory Server: TypeScript and SQLite (WAL + FTS5 BM25) Model Context Protocol server enabling coding agents to share notes and session history across runs.
+
+## Field Notes & Writing
+
+- [Cutting My Self-Hosted MCP Server From 46 Tools to 22](https://tylermiranda.com/posts/cutting-mcp-server-from-46-to-22-tools/): Trimmed a self-hosted MCP memory server from 46 tools (~8,014 tokens) to 22 default tools (~3,486 tokens, 56.5% smaller) with annotations, strict schemas (`additionalProperties: false`), and contract tests.
+- [Beyond the Demo: Building an Agent Harness on Top of Off-the-Shelf Runtimes](https://tylermiranda.com/posts/building-a-custom-agent-harness/): Architectural notes on adding shared memory, session history, and rule inheritance on top of off-the-shelf AI agent runtimes.
+- [The day my e-reader erased 200 pages: building an open-source 'Whispersync'](https://tylermiranda.com/posts/open-source-whispersync/): Solving a 900ms distributed systems race condition in self-hosted reading progress sync using server-side monotonicity across e-ink and web clients.
+
+## Core Focus Areas
+
+- Enterprise Virtual Desktop Infrastructure (VDI): Citrix DaaS, XenDesktop/XenApp, NetScaler ADC, Azure Virtual Desktop (AVD), Windows 365 Cloud PC
+- Endpoint & Identity Management: Microsoft Intune, Entra ID, Active Directory, PowerShell, REST API automation
+- AI Tooling & Personal Software: Model Context Protocol (MCP), AI agent harnesses and guardrails, Cloudflare Workers, D1, TypeScript, Python, SQLite, SwiftUI, Swift 6
